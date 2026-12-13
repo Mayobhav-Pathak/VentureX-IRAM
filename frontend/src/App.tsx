@@ -1,6 +1,7 @@
 // frontend/src/App.tsx
 import React, { useEffect, useMemo, useState } from "react";
 import type { Session } from "@supabase/supabase-js";
+import { Analytics } from "@vercel/analytics/react";
 import {
   AlertTriangle,
   CheckCircle2,
@@ -1009,7 +1010,7 @@ useEffect(() => {
     activeBlocksCount: uptimeMetrics.active_blocks_count,
   }}
 />
+      <Analytics />
     </div>
   );
 }
-
